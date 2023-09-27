@@ -5,7 +5,7 @@ La versión 1.5 es la versión anterior con la particularidad de que almacena to
 La versión 2.0 es una versión mejorada de las versiones anteriores, cambiando su filosofía de trabajo para centrarse solo en un servidor y aprovechar el sharing url que este proporciona, como así también un fron-end (web) dedicada para los clientes.
 
 # v1.0:
-* Instalación
+* [Instalación](v1.0#instalación)
 * Instalación Servidor
 * Manual de usuario
 
