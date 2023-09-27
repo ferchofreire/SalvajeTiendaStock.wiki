@@ -6,7 +6,7 @@ La versión 2.0 es una versión mejorada de las versiones anteriores, cambiando 
 
 # v1.0:
 * [Instalación](v1.0#instalación)
-* Instalación Servidor
+* [Instalación Servidor](v1.0#instalación-en-servidor)
 * Manual de usuario
 
 # v1.5:
