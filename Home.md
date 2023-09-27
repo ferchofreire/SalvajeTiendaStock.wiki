@@ -7,20 +7,13 @@ La versión 2.0 es una versión mejorada de las versiones anteriores, cambiando 
 # v1.0:
 * Instalación
 * Instalación Servidor
-
-Manual de uso V1.0:
-----
-* Ingresar un nuevo artículo
-* Ingresar un Nuevo lote de Stock
-* Ingresar una nueva venta.
+* Manual de usuario
 
 # v1.5:
 * Instalación
-Manual de uso V1.5:
-----
+* Manual de usuario
 
 # v2.0
 
 * Instalación Servidor
-Manual de uso V2.0:
-----
+* Manual de usuario
